@@ -1,0 +1,28 @@
+---
+id: "1702918887611"
+related:
+  - "[[Roteiro de estudo JavaScript]]"
+  - "[[Roteiro de estudo React]]"
+---
+# Babel
+---
+O Babel é uma ferramenta que realiza a **transpilação do código** JavaScript moderno (ES6/ES7 e superiores) para versões mais antigas compatíveis com a maioria dos navegadores. 
+
+Isso garante que o código escrito usando as últimas características da linguagem possa ser executado em ambientes que não suportam nativamente essas funcionalidades.
+# Referências
+---
+- [[Curso de React.Js e Next.Js (nível intermediário e avançado)]]
+ -selection c
+---
+id: "1702918918185"
+related:
+  - "[[Roteiro de estudo JavaScript]]"
+  - "[[Roteiro de estudo React]]"
+---
+# Webpack
+---
+O Webpack é um **empacotador de módulos** que permite gerenciar dependências, empacotar recursos e criar **bundles** (pacotes) otimizados para a web.
+# Referências
+---
+- [[Curso de React.Js e Next.Js (nível intermediário e avançado)]]
+ -selection c
